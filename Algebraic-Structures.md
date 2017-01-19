@@ -1,2 +1,2 @@
 First let's talk about [algebraic structures](https://en.wikipedia.org/wiki/Algebraic_structure).
-In mathematics, and more specifically in abstract algebra, an **algebraic structure** is a [set](https://github.com/kogoia/functional-js-samples/wiki/Mathematical-Terms#set) with one o more [finitary operations](https://en.wikipedia.org/wiki/Operation_(mathematics)) defined on it that satisfies a list of axioms.
+In mathematics, and more specifically in [abstract algebra](https://en.wikipedia.org/wiki/Abstract_algebra), an **algebraic structure** is a [set](https://github.com/kogoia/functional-js-samples/wiki/Mathematical-Terms#set) with one o more [finitary operations](https://en.wikipedia.org/wiki/Operation_(mathematics)) defined on it that satisfies a list of axioms.
