@@ -13,7 +13,7 @@ Object is an abstract thing arising in mathematics. In mathematical practice, an
 
 ### Set
 
-In mathematics, a **set** is a well-defined collection of distinct objects
+In mathematics, a **set** is a well-defined collection of distinct [objects](https://github.com/kogoia/functional-js-samples/wiki#object). For example the numbers `2`, `4` and `6` are distinct objects when considered separately, but when they are considered collectively they form a single set of ise three, written `{2,4,6}`.
 
 ### Operations
 
