@@ -4,7 +4,7 @@ Let's talk a little bit about mathematical terminologies.
  - [Operatoins](https://github.com/kogoia/functional-js-samples/wiki/Mathematical-Terms#operations)
 
 ### Object
-[Object](https://en.wikipedia.org/wiki/Mathematical_object) is an abstract thing arising in mathematics. In mathematical practice, an _object_ is anything that has been formally defined. Commonly encountered mathematical objects include: [numbers](https://en.wikipedia.org/wiki/Number), [functions](https://en.wikipedia.org/wiki/Function_(mathematics)), [partitions](https://en.wikipedia.org/wiki/Partition_of_a_set), etc.
+**[Object](https://en.wikipedia.org/wiki/Mathematical_object)** is an abstract thing arising in mathematics. In mathematical practice, an _object_ is anything that has been formally defined. Commonly encountered mathematical objects include: [numbers](https://en.wikipedia.org/wiki/Number), [functions](https://en.wikipedia.org/wiki/Function_(mathematics)), [partitions](https://en.wikipedia.org/wiki/Partition_of_a_set), etc.
 
 
 ### Set
