@@ -1,0 +1,1 @@
+→ [Next - Algebraic Structures](https://github.com/kogoia/functional-js-samples/wiki/Algebraic-Structures)
