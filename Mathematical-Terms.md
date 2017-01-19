@@ -12,6 +12,5 @@ Object is an abstract thing arising in mathematics. In mathematical practice, an
 In mathematics, a **set** is a well-defined collection of distinct [objects](https://github.com/kogoia/functional-js-samples/wiki#object). For example the numbers `2`, `4` and `6` are distinct objects when considered separately, but when they are considered collectively they form a single set of ise three, written `{2,4,6}`.
 
 ### Operations
-
-First let's talk about [algebraic structures](https://en.wikipedia.org/wiki/Algebraic_structure).
-In mathematics, and more specifically in abstract algebra, an **algebraic structure** is a set with one o more [finitary operations](https://en.wikipedia.org/wiki/Operation_(mathematics)) defined on it that satisfies a list of axioms.
+In mathematics, an operation is a calculation from zero or more input values (called operands) to an output value.
+The number of arguments is called the type of _arity_ of the operation. The most commonly studied operations are [binary operations](https://en.wikipedia.org/wiki/Binary_operation) of arity 2. Generally, the arity is supposed to be finite. In this context, the usual operations, of finite arity are also called **finitary operations**
