@@ -21,4 +21,4 @@ For a general [binary operator](https://github.com/kogoia/functional-js-samples/
 
 
 ## Inverse Elements
-The negative numbers give rise to the concept of **inverse elements**. For addition, the inverse of _a_ is written _−a_, and for multiplication the inverse is written _aˉ¹_. A general two-sided inverse element _a−1_ satisfies the property that _a_ ∗ _aˉ¹_ = **e** and _aˉ¹_ ∗ _a_ = **e**, where **e** is the [identity element](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#identity-elements).
+The negative numbers give rise to the concept of **inverse elements**. For addition, the inverse of _a_ is written _−a_, and for multiplication the inverse is written _aˉ¹_. A general two-sided inverse element _aˉ¹_ satisfies the property that _a_ ∗ _aˉ¹_ = **e** and _aˉ¹_ ∗ _a_ = **e**, where **e** is the [identity element](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#identity-elements).
