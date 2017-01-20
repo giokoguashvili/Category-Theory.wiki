@@ -1,4 +1,4 @@
-In algebra, which is a broad division of mathematics, **abstract algebra** is the study of [algebraic structures](). **Abstract algebra** extends the familiar concepts found in elementary algebra and arithmetic of numbers to more general concepts. Here are listed fundamental concepts in abstract algebra.
+In algebra, which is a broad division of mathematics, **abstract algebra** is the study of [algebraic structures](https://github.com/kogoia/functional-js-samples/wiki/Algebraic-Structures). **Abstract algebra** extends the familiar concepts found in elementary algebra and arithmetic of numbers to more general concepts. Here are listed fundamental concepts in abstract algebra.
 
  - [Sets](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#sets)
  - [Binary Operations](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#binary-operations)
