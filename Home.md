@@ -5,4 +5,4 @@ We start with a little theory.
 - [Mathematical Terms](https://github.com/kogoia/functional-js-samples/wiki/Mathematical-Terms)
 - [Abstract Algebra](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra)
 - [Algebraic Structures](https://github.com/kogoia/functional-js-samples/wiki/Algebraic-Structures)
-- [Functional in JS](https://github.com/kogoia/functional-js-samples/wiki/Home)
+- [Functional in JS](https://github.com/kogoia/functional-js-samples/wiki/Functional-in-JS)
