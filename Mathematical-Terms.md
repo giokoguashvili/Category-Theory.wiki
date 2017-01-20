@@ -17,4 +17,4 @@ In mathematics, an **[operation](https://en.wikipedia.org/wiki/Operation_(mathem
 The number of arguments is called the type of _arity_ of the operation. The most commonly studied operations are [binary operations](https://en.wikipedia.org/wiki/Binary_operation) of arity 2. Generally, the arity is supposed to be finite. In this context, the usual operations, of finite arity are also called **finitary operations**
 
 ## Abstract Algebra
-**[Abstract algebra](https://en.wikipedia.org/wiki/Abstract_algebra)** is the area of modern mathematics that considers algebraic structures to be sets with [operations](https://github.com/kogoia/functional-js-samples/wiki/Mathematical-Terms#operations) defined on them.
+**[Abstract algebra](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra)** is the area of modern mathematics that considers algebraic structures to be sets with [operations](https://github.com/kogoia/functional-js-samples/wiki/Mathematical-Terms#operations) defined on them.
