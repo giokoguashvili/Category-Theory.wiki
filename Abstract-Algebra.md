@@ -32,5 +32,5 @@ For example: _**(**2 + 3**)** + 4 = 2 + **(**3 + 4**)**_. In general, this becom
 That is, the order of the numbers does not affect the result. 
 
 For example: _2 + 3 = 3 + 2_. In general, this becomes _a ∗ b = b ∗ a_. This property does not hold for all [binary operations](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#binary-operations).
-Addition and multiplication of real numbers are both commutative.
+Addition and multiplication of real numbers are both **commutative**.
 
