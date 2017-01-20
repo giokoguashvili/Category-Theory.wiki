@@ -15,4 +15,6 @@ Rather than just considering the different types of numbers, abstract algebra de
 The notion of _addition_ (+) is abstracted to give a **binary operation**, ∗ say. The notion of binary operation is meaningless without the set on which the operation is defined. For two elements a and b in a set S, a ∗ b is another element in the set; this condition is called closure.
 
 ## Identity Elements
-The numbers _zero_ and _one_ are abstracted to give the notion of an **identity element** for an operation. _Zero_ is the identity element for addition and _one_ is the identity element for multiplication. For a general [binary operator](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#binary-operations) **∗** the identity element **e** must satisfy _a_ ∗ **e** = _a_ and **e** ∗ _a_ = _a_, and is necessarily unique, if it exists. This holds for addition as _a_ + **0** = _a_ and **0** + _a_ = _a_ and multiplication _a_ × **1** = _a_ and **1** × _a_ = _a_.
+The numbers _zero_ and _one_ are abstracted to give the notion of an **identity element** for an operation. _Zero_ is the identity element for addition and _one_ is the identity element for multiplication. 
+
+For a general [binary operator](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#binary-operations) **∗** the identity element **e** must satisfy _a_ ∗ **e** = _a_ and **e** ∗ _a_ = _a_, and is necessarily unique, if it exists. This holds for addition as _a_ + **0** = _a_ and **0** + _a_ = _a_ and multiplication _a_ × **1** = _a_ and **1** × _a_ = _a_.
