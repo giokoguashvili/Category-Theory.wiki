@@ -20,5 +20,9 @@ Combining the concepts mentioned in previous article [Abstract Algebra](https://
 
 Algebraic structures are defined through different configurations of axioms. Universal algebra abstractly studies such objects. A **magma** is a basic kind of [algebraic structure](https://github.com/kogoia/functional-js-samples/wiki/Algebraic-Structures).
 
-In [next](https://github.com/kogoia/functional-js-samples/wiki/Functional-in-JS) article I will try write this algebraic structures in JavaScript code 
+![monoid](https://cloud.githubusercontent.com/assets/8178412/22173266/ae46114c-dfd6-11e6-9865-8513e2615119.png)
+
+***
+
+In [next](https://github.com/kogoia/functional-js-samples/wiki/Functional-in-JS) article I will try to write this algebraic structures in JavaScript code. 
 
