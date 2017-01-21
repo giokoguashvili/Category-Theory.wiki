@@ -3,3 +3,5 @@ Combining the concepts mentioned in previous article [Abstract Algebra](https://
  - An [identity element](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#identity-elements) **e** exists, such that for every member _a_ of _S_, **e** ∗ _a_ and _a_ ∗ **e** are both identical to _a_.
  - Every element has an [inverse](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#inverse-elements): for every member _a_ of _S_, there exists _a_ member _aˉ¹_ such that _a_ ∗ _aˉ¹_ and _aˉ¹_ ∗ _a_ are both identical to the [identity element](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#identity-elements).
  - The [operation](https://github.com/kogoia/functional-js-samples/wiki/Mathematical-Terms#operations) is [associative](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#associativity): if _a_, _b_ and _c_ are members of **S**, then (a ∗ b) ∗ c is identical to a ∗ (b ∗ c).
+
+In full generality, algebraic structures may involve an arbitrary number of sets and operations that can combine more than two elements (higher arity), but this article focuses on binary operations on one or two sets. 
