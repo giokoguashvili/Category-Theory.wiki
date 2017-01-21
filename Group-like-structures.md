@@ -24,5 +24,5 @@ Algebraic structures are defined through different configurations of axioms. Uni
 
 ***
 
-In [next](https://github.com/kogoia/functional-js-samples/wiki/Functional-in-JS) article I will try to write this algebraic structures in JavaScript code. 
+In [next](https://github.com/kogoia/functional-js-samples/wiki/Functional-in-JS) article we will try to write this algebraic structures with JavaScript code. 
 
