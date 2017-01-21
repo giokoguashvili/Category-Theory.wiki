@@ -2,6 +2,7 @@ In algebra, which is a broad division of mathematics, **abstract algebra** is th
 
  - [Sets](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#sets)
  - [Binary Operations](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#binary-operations)
+ - [Closure](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#Closure)
  - [Identity Elements](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#identity-elements)
  - [Inverse Elements](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#inverse-elements)
  - [Associativity](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#associativity)
@@ -13,6 +14,9 @@ Rather than just considering the different types of numbers, abstract algebra de
 
 ## Binary Operations
 The notion of _addition_ (+) is abstracted to give a **binary operation**, **∗** say. The notion of binary operation is meaningless without the set on which the operation is defined. For two elements a and b in a set S, a ∗ b is another element in the set; this condition is called closure.
+
+## Closure 
+For all _a_, _b_ in _S_, the result of the operation, _a_ ∗ _b_, is also in _S_.
 
 ## Identity Elements
 The numbers _zero_ and _one_ are abstracted to give the notion of an **identity element** for an operation. _Zero_ is the identity element for addition and _one_ is the identity element for multiplication. 
