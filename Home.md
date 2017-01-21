@@ -1,6 +1,6 @@
 Welcome to the Functional JS basics.
 
-We start with a little theory. 
+We start with a little bit of theory.
 
 - [Mathematical Terms](https://github.com/kogoia/functional-js-samples/wiki/Mathematical-Terms)
 - [Abstract Algebra](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra)
