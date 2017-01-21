@@ -16,6 +16,7 @@ Rather than just considering the different types of numbers, abstract algebra de
 The notion of _addition_ (+) is abstracted to give a **binary operation**, **∗** say. The notion of binary operation is meaningless without the set on which the operation is defined. For two elements a and b in a set S, a ∗ b is another element in the set; this condition is called closure.
 
 ## Closure 
+A [set](https://github.com/kogoia/functional-js-samples/wiki/Mathematical-Terms#set) has **closure* under an [operation](https://github.com/kogoia/functional-js-samples/wiki/Mathematical-Terms#operations) if performance of that [operation](https://github.com/kogoia/functional-js-samples/wiki/Mathematical-Terms#operations) on members of the set always produces a member of the same [set](https://github.com/kogoia/functional-js-samples/wiki/Mathematical-Terms#set).
 For all _a_, _b_ in _S_, the result of the operation, _a_ ∗ _b_, is also in _S_.
 
 ## Identity Elements
