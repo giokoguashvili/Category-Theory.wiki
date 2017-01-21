@@ -15,7 +15,7 @@ The [operation](https://github.com/kogoia/functional-js-samples/wiki/Mathematica
 
  - [Magma]():  _S_ and a single [binary operation](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#binary-operations) over _S_ plus [closure](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#Closure).
  - [Semigroup](): an [associative](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#associativity) **magma**. 
- - [Monoid](): a **semigroup** with [identity](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#identity-elements)
+ - [Monoid](): a **semigroup** with [identity](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#identity-elements).
  - [Group]():  a **monoid** with a operation, giving rise to [inverse elements](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#inverse-elements).
 
 Algebraic structures are defined through different configurations of axioms. Universal algebra abstractly studies such objects. A **magma** is a basic kind of [algebraic structure](https://github.com/kogoia/functional-js-samples/wiki/Algebraic-Structures).
