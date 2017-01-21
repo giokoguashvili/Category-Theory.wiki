@@ -8,7 +8,7 @@ In full generality, **[algebraic structures](https://en.wikipedia.org/wiki/Algeb
 
 ### One set with operations
  - Simple structures: **no** [binary operation](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#binary-operations)
- - **[Group-like structures]()**: **one** [binary operation](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#binary-operations). The binary operation can be indicated by any symbol.
+ - **[Group-like structures](https://github.com/kogoia/functional-js-samples/wiki/Group-like-structures)**: **one** [binary operation](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#binary-operations). The binary operation can be indicated by any symbol.
  - Ring-like structures: **two** [binary operation](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#binary-operations), often called addition and multiplication, with multiplication distributing over addition.
  - Lattice structures: **two** or **more** [binary operation](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#binary-operations), including operations called meet and join, connected by the absorption law.
  - ...
