@@ -13,4 +13,4 @@ A **semigroup** is a [set](https://github.com/kogoia/functional-js-samples/wiki/
 
  - For all ∀ a, b ∈ S, the equation (a ∗ b) ∗ c = a ∗ (b ∗ c) holds.
 
-More succinctly, a **semigroup** is an [associative](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#associativity) [magma](https://github.com/kogoia/functional-js-samples/wiki/Functional-in-JS#magma)
+More succinctly, a **semigroup** is an [associative](https://github.com/kogoia/functional-js-samples/wiki/Abstract-Algebra#associativity) [magma](https://github.com/kogoia/functional-js-samples/wiki/Functional-in-JS#magma).
